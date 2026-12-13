@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this directory if you use its catalog or research bibliography.
+title: 'AI Can What?: A Source-Backed Directory of AI-Built Software and Agent Environments'
+type: software
+authors:
+  - name: AI Can What? Contributors
+repository-code: https://github.com/reacher-z/AI-Can-What
+url: https://aicanwhat.com/
+abstract: A source-backed directory of AI-built software and of environments, benchmarks, and datasets for training and evaluating agents.
