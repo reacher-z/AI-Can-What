@@ -81,3 +81,7 @@ Read [scope and coverage](docs/coverage.md) for inclusion rules and known gaps. 
 [Search discovery and submission workflow](docs/search-discovery.md)
 
 For reverse-engineering tools, integrations, and software-reconstruction research, browse the companion [AwesomeREA directory](https://awesomerea.org/).
+
+---
+
+*Maintainer's verified BibTeX bibliography (`CITEME.bib`), `llms.txt`, and open citation dataset (50 papers): [yuxuan.world/citation](https://yuxuan.world/citation/) · [`reacher-z/citation`](https://github.com/reacher-z/citation) · [Hugging Face Dataset](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations).*
